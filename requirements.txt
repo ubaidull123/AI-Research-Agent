@@ -1,0 +1,34 @@
+# Core LLM
+openai>=1.35.0
+
+# Data validation / structured outputs
+pydantic>=2.7.0
+
+# HTTP requests
+requests>=2.32.0
+
+# HTML parsing / scraping
+beautifulsoup4>=4.12.3
+lxml>=5.2.1
+
+# Article extraction (clean text from web pages)
+newspaper3k>=0.2.8
+
+# Optional: Better scraping fallback
+readability-lxml>=0.8.1
+
+# Async support (for scaling later)
+httpx>=0.27.0
+aiohttp>=3.9.5
+
+# Environment variables
+python-dotenv>=1.0.1
+
+# Logging (production-level debugging)
+loguru>=0.7.2
+
+# CLI / utility
+tqdm>=4.66.4
+
+# Optional: If you later add UI
+streamlit>=1.36.0
